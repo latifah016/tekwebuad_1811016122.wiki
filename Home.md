@@ -11,6 +11,11 @@ Menyenangkan, membawa angin segar dibandingkan php.
 Mudah sekali menulis kode di Node.js. Kita bahkan bisa membacanya seperti bahasa manusia.
 
 B. Ekosistem pada Komputer
+1. windows 8.1 Pro @2013 Microsoft Comporation
+2. Prosesor AMD A8-7410 APU with Radeon R% Grahics 2.2GHz
+3. RAM 4GB
+4. System Type 64-bit OS,  64 Based prosesor
+
 
 C. Langkah - Langkah Instalsi
 1.       Download Node.JS Installer pada website resminya di https://nodejs.org/download/
