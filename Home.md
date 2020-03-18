@@ -16,9 +16,6 @@ C. Langkah - Langkah Instalsi
 1.       Download Node.JS Installer pada website resminya di https://nodejs.org/download/
 2.       Jalankan file msi yang sudah didownload.
 3.       Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
-
-
-
 4.       Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
 5.       Cek Instalasi dan VERSI node js dengan = node -v dan npm -v
 
