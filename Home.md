@@ -1,13 +1,27 @@
-Welcome to the tekwebuad_1811016122 wiki!
-langkah - langkah install node js pada windows
+### Instalasi NodeJS pada Windows8
 
+A. Ulasan Teknologi NodeJS
+
+Node.js memiliki performa yang sangat baik sehingga membuat saya menjadi sangat produktif.
+Ringan untuk melakukan development dilingkungan enterprise, ditambah 400.000 lebih paket npm yang sudah tersedia.
+Front-end, back-end, dan tester menggunakan bahasa yang sama.
+Bisa melakukan pengembangan dengan produktif baik di backend maupun di frontend tanpa harus pusing karena sintaks yang berbeda. Semua menggunakan JavaScript dan cepat untuk membuat prototipe.
+Bahasa yang sama di klien dan server; JavaScript kondusif untuk melakukan functional programming; TypeScript bisa bekerja dengan baik bersama node; memiliki i/o non blocking.
+Menyenangkan, membawa angin segar dibandingkan php.
+Mudah sekali menulis kode di Node.js. Kita bahkan bisa membacanya seperti bahasa manusia.
+
+B. Ekosistem pada Komputer
+
+C. Langkah - Langkah Instalsi
 1.       Download Node.JS Installer pada website resminya di https://nodejs.org/download/
 
 2.       Jalankan file msi yang sudah didownload.
 
 3.       Ikuti petunjuk dan User Agreement. Dan tunggu sampai installasi selesai
 
+
+
 4.       Sekarang kalian restart computer kalian agar node js dapat terinstall dengan sempurna
 
-5.       Cek Instalasi dan servi node js dengan = node -v dan npm -v
+5.       Cek Instalasi dan VERSI node js dengan = node -v dan npm -v
 
